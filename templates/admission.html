@@ -2,14 +2,14 @@
 {% block content %}
 
 <style>
-   
+
     body {
-        background-color: #f4f7f6; 
+        background-color: #f4f7f6;
         font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     }
 
     .form-container {
-        max-width: 550px; 
+        max-width: 550px;
         margin: 50px auto;
         padding: 40px;
         background: #ffffff;
@@ -43,12 +43,12 @@
     .common select {
         width: 100%;
         padding: 12px 15px;
-        border: 2px solid #e2e8f0; 
+        border: 2px solid #e2e8f0;
         border-radius: 8px;
         font-size: 15px;
         color: #2d3748;
-        transition: all 0.3s ease; 
-        box-sizing: border-box; 
+        transition: all 0.3s ease;
+        box-sizing: border-box;
     }
 
 
@@ -56,7 +56,7 @@
     .common select:focus {
         outline: none;
         border-color: #1d70b8;
-        box-shadow: 0 0 0 3px rgba(29, 112, 184, 0.1); 
+        box-shadow: 0 0 0 3px rgba(29, 112, 184, 0.1);
     }
 
 
@@ -64,9 +64,9 @@
         font-size: 12px;
         margin-top: 5px;
         font-weight: 500;
-        min-height: 15px; 
+        min-height: 15px;
     }
-    
+
 
     .form-container button {
         width: 100%;
@@ -88,7 +88,7 @@
     }
 
     .form-container button:active {
-        transform: scale(0.98); 
+        transform: scale(0.98);
     }
 </style>
 
@@ -101,37 +101,37 @@
 
         <div class="common">
             <label>Parent Name</label>
-            <input type="text" id="parent_name" name="parent_name">
+            <input type="text" id="parent_name" name="parent_name" required>
             <div id="parentError"></div>
         </div>
 
         <div class="common">
             <label>Student Name</label>
-            <input type="text" id="student_name" name="student_name">
+            <input type="text" id="student_name" name="student_name" required>
             <div id="studentError"></div>
         </div>
 
         <div class="common">
             <label>Student Email</label>
-            <input type="text" id="email" name="student_email">
+            <input type="text" id="email" name="student_email" required>
             <div id="emailError"></div>
         </div>
 
         <div class="common">
             <label>Mobile Number</label>
-            <input type="text" id="number" name = "mobile_number">
+            <input type="text" id="number" name = "mobile_number" required>
             <div id="numberError"></div>
         </div>
 
         <div class="common">
             <label>Date of Birth</label>
-            <input type="date" id="dob" name = "date_of_birth">
+            <input type="date" id="dob" name = "date_of_birth" required>
             <div id="dobError"></div>
         </div>
 
         <div class="common">
             <label>Gender</label>
-            <select id="gender" name = "gender">
+            <select id="gender" name = "gender" required>
                 <option value="">-- Select Gender --</option>
                 <option>Male</option>
                 <option>Female</option>
@@ -141,7 +141,7 @@
 
         <div class="common">
             <label>Department</label>
-            <select name="department">
+            <select id="department" name="department" required>
                 <option value="">-- Select Department --</option>
                 <option value="CSE">Computer Science & Engineering</option>
                 <option value="AIML">CSE ( AI & ML )</option>
@@ -153,7 +153,8 @@
             <div id="deptError"></div>
         </div>
 
-        <button type="submit" onclick="submit()">Submit</button>
+        <button type="submit">Submit</button>
+
     </form>
 </div>
 
